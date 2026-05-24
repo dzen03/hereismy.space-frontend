@@ -1,0 +1,11 @@
+/* Reusable gallery styles */
+.items {
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.015);
+  }
+}
